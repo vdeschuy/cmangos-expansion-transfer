@@ -1,0 +1,54 @@
+# Example configuration for cmangos-expansion-transfer.
+# Copy it to config.toml and adjust it to your server.
+# The database values are the defaults shipped in mangosd.conf.dist.
+# core_path and dbc_path have no portable default; fill in your own.
+# On Windows, write paths with forward slashes ("C:/...") or single-quoted literal strings ('C:\...').
+
+# MYSQL_PATH; empty means auto-detect mariadb, then mysql, on PATH.
+mysql_client = ""
+# The dump client; empty means auto-detect mariadb-dump, then mysqldump, on PATH.
+mysql_dump_client = ""
+
+[source]
+# tbc, classic or wotlk
+expansion = "tbc"
+# MYSQL_HOST
+host = "127.0.0.1"
+# MYSQL_PORT
+port = 3306
+# MYSQL_USERNAME
+user = "mangos"
+# MYSQL_PASSWORD
+password = "mangos"
+# CHAR_DB_NAME
+characters_db = "tbccharacters"
+# WORLD_DB_NAME
+world_db = "tbcmangos"
+# REALM_DB_NAME
+realmd_db = "tbcrealmd"
+# CORE_PATH; the CMaNGOS source tree, a relative path resolves against this file's folder
+core_path = ""
+# DBC directory, normally <server run folder>/bin/dbc
+dbc_path = ""
+
+[target]
+# tbc, classic or wotlk
+expansion = "classic"
+# MYSQL_HOST
+host = "127.0.0.1"
+# MYSQL_PORT
+port = 3306
+# MYSQL_USERNAME
+user = "mangos"
+# MYSQL_PASSWORD
+password = "mangos"
+# CHAR_DB_NAME
+characters_db = "classiccharacters"
+# WORLD_DB_NAME
+world_db = "classicmangos"
+# REALM_DB_NAME
+realmd_db = "classicrealmd"
+# CORE_PATH; the CMaNGOS source tree, a relative path resolves against this file's folder
+core_path = ""
+# DBC directory, normally <server run folder>/bin/dbc
+dbc_path = ""

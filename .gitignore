@@ -1,0 +1,19 @@
+# Implementation plan details
+requirements/**/plan/
+requirements/**/reviews.md
+
+# Actual configuration
+config.toml
+*.local.toml
+
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+
+# VS code
+.vscode/

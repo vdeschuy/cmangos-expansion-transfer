@@ -1,0 +1,63 @@
+{
+  "character": {
+    "account": 26,
+    "class_id": 4,
+    "guid": 189,
+    "level": 60,
+    "name": "Fixture",
+    "race": 7
+  },
+  "counts": {
+    "dropped": 15,
+    "kept": 21,
+    "mapped": 6,
+    "reset": 18
+  },
+  "kept_by_table": {
+    "character_account_data": 1,
+    "character_action": 1,
+    "character_aura": 1,
+    "character_gifts": 1,
+    "character_homebind": 1,
+    "character_inventory": 3,
+    "character_pet": 1,
+    "character_pet_declinedname": 1,
+    "character_queststatus": 1,
+    "character_queststatus_daily": 0,
+    "character_queststatus_monthly": 0,
+    "character_queststatus_weekly": 0,
+    "character_reputation": 1,
+    "character_skills": 1,
+    "character_spell": 1,
+    "character_spell_cooldown": 0,
+    "characters": 1,
+    "item_instance": 2,
+    "item_loot": 1,
+    "item_text": 1,
+    "pet_aura": 1,
+    "pet_spell": 1,
+    "pet_spell_cooldown": 0
+  },
+  "tables": {
+    "character_account_data": "cfc76ddbd2a53df30e00ee60bf8f83ab3ccafc928dd0f11190d8f15b1b45a82c",
+    "character_action": "cb5eec98a73184557e73be99ea90c9a049de924506e0d02197e1cfc96a91fdba",
+    "character_aura": "388649c0a447fc15895e78790b2675aa2069f3dac88f2e72a2ce8749423fde2f",
+    "character_gifts": "edc381983529f914e60d31e82c8e1f1723495a18de6074ab9ffb2453777e435f",
+    "character_homebind": "6f148ef6755fced15c0e42db7a59d968ef8b97b5471987902bcf3d2be8c1a949",
+    "character_inventory": "0827c89665ea3f3904778895a73785d4fbbe4083fac1ad3155f0c9fc22152a0d",
+    "character_pet": "18e607c9dc9cd77eb80bba9fb4d6e90a1e8c2bf9b673f6c3f0997189161ebfb2",
+    "character_pet_declinedname": "c0c26e760db321cc4d8f7372e0ef9133d0030d3761894fc21d485d5ee0a9feb1",
+    "character_queststatus": "b806dc0202c87910655fcd1437488dbeb37f4d65dcb782be469aec285cf2f717",
+    "character_reputation": "1bf3571079caa250716d2924cf116e0d8653408d9342b5ba8b730749e1ef75b8",
+    "character_skills": "73a28f883c9f75f26d8a9f11a66e5bf5dbbcc32a44aaf81edaff2f65b39ac8c6",
+    "character_spell": "466f2e8e2c55d908b9aee099b126ec94be316509c8a2ece8be5e4fc987e99d84",
+    "character_spell_cooldown": "33a035f92b1ee8a90e165a591e4565cfa2b111be99a6d46fc0eb4a7adb6a2d15",
+    "characters": "9d987ab857ee647ecbf652de42470277dae46b8a16023aabb6596dc5842aa9a4",
+    "item_instance": "30eec1a2499170fb6d8b04956d9cf5af7d6e7f2d6e0eee417430db660c9f11b4",
+    "item_loot": "687c741932596303d5598e6d867fa9fe4bda41c741cdce1b94c5ddf37585d2c1",
+    "item_text": "c269c375fc2ee2f9d3d3921879753a6d03682c384745d207655cac1eaf2ed2da",
+    "pet_aura": "2c612da45edda6d099d8b13e8b1b27a31fdd7bb96e6baff4ff1515838831913e",
+    "pet_spell": "18965aa5d8aefbe6456319b6e0abf39ecfd612beabbe0bc987f7d36cce4ac80d",
+    "pet_spell_cooldown": "f8fa50222626ced879cc4da05bb50a161df08efed30c8ec0f2ac693c2520b499"
+  }
+}
